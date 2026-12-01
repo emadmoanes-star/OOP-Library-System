@@ -1,4 +1,3 @@
-
 package library;
 
 import java.util.Scanner;
@@ -21,7 +20,9 @@ public class Main {
             System.out.println("4. Return Item");
             System.out.println("5. List Catalog");
             System.out.println("6. Report");
-            System.out.println("7. Exit");
+            System.out.println("7. Search Item by Title");
+            System.out.println("8. Show Available Items Only");
+            System.out.println("9. Exit");
 
             choice = readInt("Enter choice: ");
 
@@ -52,6 +53,16 @@ public class Main {
                     break;
 
                 case 7:
+                    System.out.print("Enter title to search: ");
+                    String keyword = scanner.nextLine();
+                    library.searchByTitle(keyword);
+                    break;
+
+                case 8:
+                    library.listAvailableItems();
+                    break;
+
+                case 9:
                     System.out.println("Goodbye!");
                     break;
 
@@ -59,7 +70,7 @@ public class Main {
                     System.out.println("Invalid choice. Try again.");
             }
 
-        } while (choice != 7);
+        } while (choice != 9);
 
         scanner.close();
     }

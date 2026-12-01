@@ -143,6 +143,59 @@ public class Library {
         }
     }
 
+
+    // Search Item by Title (Bonus)
+    public void searchByTitle(String keyword) {
+
+        if (keyword == null || keyword.trim().isEmpty()) {
+            System.out.println("Search keyword cannot be empty.");
+            return;
+        }
+
+        boolean found = false;
+
+        String searchText = keyword.trim().toLowerCase();
+
+        System.out.println("\n---------- SEARCH RESULTS ----------");
+
+        for (LibraryItem item : catalog.values()) {
+
+            if (item.getTitle().toLowerCase().contains(searchText)) {
+                item.displayInfo();
+                found = true;
+            }
+        }
+
+        if (!found) {
+            System.out.println("No matching items found.");
+        }
+
+        System.out.println("------------------------------------");
+    }
+
+    // Show Available Items Only (Bonus)
+    public void listAvailableItems() {
+
+        boolean found = false;
+
+        System.out.println("\n---------- AVAILABLE ITEMS ----------");
+
+        for (LibraryItem item : catalog.values()) {
+
+            if (!item.isBorrowed() && !borrowedIds.contains(item.getId())) {
+                item.displayInfo();
+                found = true;
+            }
+        }
+
+        if (!found) {
+            System.out.println("No available items found.");
+        }
+
+        System.out.println("-------------------------------------");
+    }
+
+
     // Print Report
     public void printReport() {
 
