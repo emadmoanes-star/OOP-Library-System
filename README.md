@@ -1,18 +1,26 @@
 
 # OOP Library Lending System
 
-## Project Description
-A Java-based Library Lending System that manages library items, members, borrowing, and returning operations.
+A Java-based Library Lending System developed using Object-Oriented Programming (OOP) concepts. The application manages library items, members, borrowing, returning, searching, and availability tracking through an interactive console menu.
 
 ## Features
+
+### Core Features
 - Add Books, Magazines, and DVDs.
+- Automatically generate unique item IDs.
 - Register library members.
+- Set borrowing limits for each member.
 - Borrow and return library items.
-- Prevent duplicate borrowing.
-- Enforce member borrowing limits.
-- Display the library catalog.
-- Generate library reports.
-- Handle invalid input and library exceptions.
+- Prevent borrowing items that are already checked out.
+- Prevent members from exceeding their borrowing limits.
+- Validate return operations.
+- Display the complete library catalog.
+- Generate detailed library reports.
+
+### Bonus Features
+- **Search Items by Title:** Search for items using full or partial titles.
+- **Available Items Only:** Display items currently available for borrowing.
+- **Statistics by Item Type:** Display item counts grouped by Books, Magazines, and DVDs.
 
 ## OOP Concepts
 - Encapsulation
@@ -20,18 +28,50 @@ A Java-based Library Lending System that manages library items, members, borrowi
 - Abstraction
 - Polymorphism
 - Method Overriding
-- Constructors and Static Members
+- Constructors
+- Static Members
 - Exception Handling
 
-## Collections
+## Data Structures
 - ArrayList
 - Map
 - Set
 
 ## Technologies
-- Java
+- Java 
 - IntelliJ IDEA
-- JDK 21
+- Git
+- GitHub
+
+## Application Menu
+
+1. Add Item
+2. Add Member
+3. Borrow Item
+4. Return Item
+5. List Catalog
+6. Report
+7. Search Item by Title
+8. Show Available Items Only
+9. Exit
+
+## Project Structure
+
+```text
+OOP-Library-System/
+├── src/
+│   └── library/
+│       ├── LibraryItem.java
+│       ├── Book.java
+│       ├── Magazine.java
+│       ├── DVD.java
+│       ├── Member.java
+│       ├── LibraryException.java
+│       ├── Library.java
+│       └── Main.java
+├── .gitignore
+└── README.md
+```
 
 ## How to Run
 1. Open the project in IntelliJ IDEA.
